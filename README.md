@@ -1,47 +1,73 @@
-# Flashcard Quiz App — CodeAlpha Task 1
+# 📚 Flashcard Quiz App
 
-A simple, clean flashcard app for studying. Built with Flutter.
+A flashcard app for studying — built as part of my **App Development Internship at [CodeAlpha](https://www.codealpha.tech)** (Task 1).
 
-## Features
-- Each card shows a question on the front; tap the card or "Show Answer" to flip to the answer, with a smooth 3D flip animation
-- Next / Previous buttons slide cards in/out in the direction you're moving
-- Light, dark, and system theme modes (toggle via the sun/moon icon, top right) — your choice is remembered
-- An animated splash screen on launch
-- Add, edit, and delete flashcards from the Manage screen (pencil icon, top right)
-- Flashcards persist locally (shared_preferences), so they're still there next time you open the app
+The idea is simple: one question at a time, flip the card when you're ready to check yourself, and move on. No clutter, no distractions — just you and your flashcards.
 
-## Project structure
+## ✨ Features
+
+- 🔄 Flip any card to reveal the answer, with a smooth 3D flip animation
+- ⬅️➡️ Next / Previous buttons to move through your deck, with a slide transition between cards
+- ✏️ Add, edit, and delete your own flashcards anytime
+- 🌗 Light, dark, and system theme modes — your preference is remembered
+- 💾 Your flashcards are saved locally, so they're still there the next time you open the app
+- 🎬 A small animated splash screen on launch, because why not
+
+## 🛠️ Built With
+
+- [Flutter](https://flutter.dev) & Dart
+- `shared_preferences` for local, on-device storage
+
+No backend, no sign-up — everything lives on your device.
+
+## 📂 Project Structure
+
 ```
 lib/
-  main.dart                      # app entry point
-  models/flashcard.dart          # Flashcard data model
-  services/storage_service.dart  # local persistence (shared_preferences)
-  theme/app_theme.dart           # light/dark ThemeData + smooth page transitions
-  theme/theme_controller.dart    # persisted theme mode (light/dark/system)
-  widgets/flip_card.dart         # reusable 3D flip animation
-  screens/splash_screen.dart     # animated launch screen
-  screens/home_screen.dart       # main study view
-  screens/manage_screen.dart     # list + add/edit/delete
-  screens/edit_flashcard_screen.dart  # add/edit form
+├── main.dart                       # app entry point
+├── models/
+│   └── flashcard.dart               # Flashcard data model
+├── services/
+│   └── storage_service.dart         # saves/loads flashcards locally
+├── theme/
+│   ├── app_theme.dart                # light & dark theme definitions
+│   └── theme_controller.dart         # remembers the user's theme choice
+├── widgets/
+│   └── flip_card.dart                # reusable flip animation
+└── screens/
+    ├── splash_screen.dart            # animated launch screen
+    ├── home_screen.dart              # main study screen
+    ├── manage_screen.dart            # list / add / edit / delete cards
+    └── edit_flashcard_screen.dart    # the add/edit form
 ```
 
-## Running it locally
-You'll need the Flutter SDK installed ([flutter.dev/get-started](https://flutter.dev/get-started)).
+## 🚀 Getting Started
+
+Make sure you have the [Flutter SDK](https://docs.flutter.dev/get-started/install) installed, then:
 
 ```bash
+git clone https://github.com/Abdurrahman-Sudais/CodeAlpha_FlashcardQuizApp.git
+cd CodeAlpha_FlashcardQuizApp
 flutter pub get
 flutter run
 ```
 
-Pick any connected device, emulator, or Chrome when prompted. `flutter run -d chrome` also works if you just want to preview it in a browser.
+Pick a connected device, emulator, or run `flutter run -d chrome` to try it in a browser.
 
-## Submitting for CodeAlpha
-1. Rename this folder / repo to `CodeAlpha_FlashcardQuizApp` (already matches their naming convention).
-2. Push to GitHub: `git init && git add . && git commit -m "Flashcard quiz app" && git remote add origin <your-repo-url> && git push -u origin main`
-3. Record a short walkthrough video, post it on LinkedIn tagging @CodeAlpha with your GitHub link.
-4. Submit via the form shared in your WhatsApp group.
+## 🧠 What I Learned
 
-## Possible extensions (optional, if you want to go further)
-- Categorize flashcards into decks/subjects
-- Track which cards you've gotten right/wrong and resurface missed ones more often
-- Shuffle mode
+This task was a good excuse to get comfortable with a few things I hadn't built from scratch before:
+
+- Building custom animations with `Transform`, `TweenAnimationBuilder`, and `AnimatedSwitcher` instead of relying on pre-built transitions
+- Structuring a Flutter app into clear layers (models, services, screens, widgets) instead of cramming everything into one file
+- Persisting simple data locally with `shared_preferences`
+- Implementing a theme system that respects the user's saved preference instead of resetting on every launch
+
+## 🙌 Acknowledgements
+
+Thanks to [CodeAlpha](https://www.codealpha.tech) for the opportunity and the project brief that kicked this off.
+
+---
+
+**Author:** Abdurrahman Sudais
+📎 [LinkedIn](#) · [GitHub](https://github.com/Abdurrahman-Sudais)
