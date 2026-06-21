@@ -70,4 +70,4 @@ Thanks to [CodeAlpha](https://www.codealpha.tech) for the opportunity and the pr
 ---
 
 **Author:** Abdurrahman Sudais
-📎 [LinkedIn](#) · [GitHub](https://github.com/Abdurrahman-Sudais)
+📎 [LinkedIn](linkedin.com/in/call-him-sudais) · [GitHub](https://github.com/Abdurrahman-Sudais)
